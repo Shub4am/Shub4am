@@ -1,8 +1,8 @@
 Hey👋, My name is Shubham
 =======================
-## I am a Full-Stack Developer💻
+## I am a Full-Stack Developer | Aspiring AI Engineer 💻
 * 🌏 I am based in Bengaluru, India
-* 📖 I am currently learning TypeScript
+* 📖 Aspiring AI Engineer actively building hands-on experience in AI, Machine Learning, and Generative AI
 * 🤝 I am open to collaborating on exciting projects
 * 🧑‍💻 Checkout my portfolio deployed using <a target="_blank" rel="noreferrer" href='https://www.prakashshubham.com/'>Hostinger</a>
 <!-- <img align='center' width="80" height="25" src='https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white' alt='Vercel'/> -->
